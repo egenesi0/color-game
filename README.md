@@ -35,7 +35,7 @@ A fun and simple javascript game where the player guesses the different colour a
 
 1. Clone the repository:
     ```bash
-    git clone https://github.com/acrazypie/color-game.git
+    git clone https://github.com/egenesi0/color-game.git
     ```
 2. Navigate into the project folder:
     ```bash
