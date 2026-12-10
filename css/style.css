@@ -93,7 +93,7 @@ ul { list-style: none; }
     font-size: 1.05rem;
     letter-spacing: 0.01em;
 }
-/* same mark as icons/favicon.svg, drawn with the theme tokens */
+/* the site's 2×2 nav mark, drawn with the theme tokens (the favicon is the app icon) */
 .nav__mark { display: grid; grid-template-columns: repeat(2, 9px); gap: 3px; }
 .nav__mark i { width: 9px; height: 9px; border-radius: 2px; background: var(--dim); }
 .nav__mark i.odd { background: var(--accent); }
