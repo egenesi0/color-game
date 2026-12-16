@@ -88,3 +88,7 @@ Thanks for checking out **Color Game**! I hope you enjoy playing.
 Feel free to open an issue or reach out if you have questions.
 
 Happy coding! 🧡
+
+## Development
+
+[Claude](https://claude.ai), Anthropic's AI assistant, is used to assist in the development of this project.
